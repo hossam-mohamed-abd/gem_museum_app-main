@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"gem-museum-app","appId":"1:631105626372:android:a5d41bc8ee27202deef051","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"gem-museum-app","configurations":{"android":"1:631105626372:android:a5d41bc8ee27202deef051","ios":"1:631105626372:ios:90c01c563e70c863eef051"}}}}}}

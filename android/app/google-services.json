@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56532826017",
+    "project_id": "gem-museum",
+    "storage_bucket": "gem-museum.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56532826017:android:f13c3e132e9b6e31bffde0",
+        "android_client_info": {
+          "package_name": "com.grandegyptianmuseum.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc6K-qNY3cM_lRBsJS55MHhAv3enXsk2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
