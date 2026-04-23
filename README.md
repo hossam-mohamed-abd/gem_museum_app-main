@@ -163,12 +163,7 @@ lib
 
 To run the project locally:
 
-```bash
-git clone https://github.com/AhmedGodaWa/gem_museum_app.git
-cd gem_museum_app
-flutter pub get
-flutter run
-```
+
 
 ---
 
@@ -182,13 +177,6 @@ flutter run
 
 ---
 
-## Author
-
-Ahmed Goda
-
-- GitHub: https://github.com/AhmedGodaWa
-
----
 
 
 ## License
