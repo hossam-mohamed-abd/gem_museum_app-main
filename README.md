@@ -127,37 +127,6 @@ lib
 └── main.dart
 ```
 
----
-## Screenshots
-
-### Onboarding
-![Onboarding](screenshots/onboarding.png)
-
-### Home
-![Home](screenshots/home.png)
-
-### Events
-![Events](screenshots/events.png)
-
-### Artifacts
-![Artifacts](screenshots/artifacts.png)
-
-### Learn
-![Learn](screenshots/learn.png)
-
-### Food
-![Food](screenshots/food.png)
-
-### Donation
-![Donation](screenshots/donation.png)
-
-### Booking
-![Booking](screenshots/booking.png)
-
-### Profile
-![Profile](screenshots/profile.png)
-
----
 
 ## Getting Started
 
